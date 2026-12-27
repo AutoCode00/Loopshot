@@ -1,0 +1,6 @@
+node_modules
+dist
+.env*
+.wrangler
+e2e-fail.png
+preview

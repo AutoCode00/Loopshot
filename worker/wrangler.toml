@@ -1,0 +1,20 @@
+name = "loopshot"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Comma-separated origins that may call this Worker. Add your custom domain here.
+ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:4173"
+MODEL = "claude-opus-5-6"
+# Gateway used to read photos back. A dedicated Pinata gateway is faster than the public one.
+IPFS_GATEWAY = "https://gateway.pinata.cloud/ipfs/"
+
+# Secrets, set once each:
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put PINATA_JWT
+
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "6770"
+simple = { limit = 20, period = 60 }

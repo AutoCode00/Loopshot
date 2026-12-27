@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Deploy LoopRing</title>
+<style>body{font:17px/1.5 system-ui;max-width:640px;margin:60px auto;padding:0 20px}button{font:inherit;padding:10px 18px;border-radius:99px;border:0;background:#131313;color:#fff;margin:0 8px 8px 0;cursor:pointer}button:disabled{opacity:.4}pre{background:#f3f3f0;padding:16px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<h1>Deploy LoopRing</h1>
+<p>MetaMask signs the deployment, so no key is typed or stored here. The wallet that signs becomes the curator: the only address that can hide a photo from the site. This cannot be changed later.</p>
+<p><button data-chain="968">Deploy to testnet (968)</button><button data-chain="677">Deploy to mainnet (677)</button></p>
+<pre id="log">Ready.</pre>
+<script type="module">
+import { BrowserProvider, ContractFactory, formatEther } from 'ethers';
+import abi from '../src/chain/abi.json';
+import build from '../contracts/LoopRing.bytecode.json';
+const NETS = { 677: ['BOT Chain', 'https://rpc.botchain.ai', 'https://scan.botchain.ai'], 968: ['BOT Chain Testnet', 'https://rpc.bohr.life', 'https://scan.bohr.life'] };
+const log = t => { document.getElementById('log').textContent += '\n' + t; };
+const buttons = document.querySelectorAll('button');
+for (const b of buttons) b.onclick = async () => {
+  buttons.forEach(x => x.disabled = true);
+  try {
+    const eth = window.ethereum; if (!eth) throw new Error('MetaMask was not found.');
+    const id = Number(b.dataset.chain), [name, rpc, scan] = NETS[id], chainId = '0x' + id.toString(16);
+    await eth.request({ method: 'eth_requestAccounts' });
+    try { await eth.request({ method: 'wallet_switchEthereumChain', params: [{ chainId }] }); }
+    catch (e) { if (e.code !== 4902) throw e; await eth.request({ method: 'wallet_addEthereumChain', params: [{ chainId, chainName: name, nativeCurrency: { name: 'BOT', symbol: 'BOT', decimals: 18 }, rpcUrls: [rpc], blockExplorerUrls: [scan] }] }); }
+    const p = new BrowserProvider(eth), s = await p.getSigner();
+    if (Number((await p.getNetwork()).chainId) !== id) throw new Error('The wallet is on another network.');
+    log(`Curator and deployer: ${s.address}\nBalance: ${formatEther(await p.getBalance(s.address))} BOT\nConfirm in MetaMask…`);
+    const c = await new ContractFactory(abi, build.bytecode, s).deploy();
+    log('Sent: ' + c.deploymentTransaction().hash); await c.waitForDeployment();
+    log(`Deployed on ${name}: ${await c.getAddress()}\n${scan}/address/${await c.getAddress()}\n\nNext: put this address in src/config.js and README.md.`);
+  } catch (e) { log('Stopped: ' + (e.shortMessage ?? e.message)); }
+  buttons.forEach(x => x.disabled = false);
+};
+</script></html>

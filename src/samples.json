@@ -1,0 +1,380 @@
+{
+ "loops": [
+  {
+   "theme": "Something round",
+   "title": "Twelve ways around",
+   "story": "A wheel at the fair, an old clock, a record still turning. Twelve people looked for a circle and each found a different one.",
+   "shots": [
+    {
+     "src": "/photos/639.webp",
+     "caption": "The big wheel at the fair"
+    },
+    {
+     "src": "/photos/175.webp",
+     "caption": "Kitchen clock, always five minutes fast"
+    },
+    {
+     "src": "/photos/248.webp",
+     "caption": "My smallest cactus"
+    },
+    {
+     "src": "/photos/1079.webp",
+     "caption": "Drawing a circle with a light"
+    },
+    {
+     "src": "/photos/239.webp",
+     "caption": "One breath and it’s gone"
+    },
+    {
+     "src": "/photos/488.webp",
+     "caption": "Lunch in a wooden bowl"
+    },
+    {
+     "src": "/photos/99.webp",
+     "caption": "Old cart wheel"
+    },
+    {
+     "src": "/photos/39.webp",
+     "caption": "Side B"
+    },
+    {
+     "src": "/photos/401.webp",
+     "caption": "Just before it left the ground"
+    },
+    {
+     "src": "/photos/517.webp",
+     "caption": "Oranges, not mine"
+    },
+    {
+     "src": "/photos/1070.webp",
+     "caption": "Holding on at ten and two"
+    },
+    {
+     "src": "/photos/529.webp",
+     "caption": "The loud one on my desk"
+    }
+   ]
+  },
+  {
+   "theme": "An animal you met",
+   "shots": [
+    {
+     "src": "/photos/237.webp",
+     "caption": "He was waiting for my sandwich"
+    },
+    {
+     "src": "/photos/200.webp",
+     "caption": "Good hair day"
+    },
+    {
+     "src": "/photos/837.webp",
+     "caption": "The boss of our street"
+    },
+    {
+     "src": "/photos/275.webp",
+     "caption": "Would not move for the photo"
+    }
+   ]
+  },
+  {
+   "theme": "Something red",
+   "title": "It was red all along",
+   "story": "A rain barrel, a tram, a tricycle parked by the step. Once you start looking for red, it turns out to be nearly everywhere.",
+   "shots": [
+    {
+     "src": "/photos/859.webp",
+     "caption": "The door I walk past every day"
+    },
+    {
+     "src": "/photos/1080.webp",
+     "caption": "Two boxes, gone by noon"
+    },
+    {
+     "src": "/photos/670.webp",
+     "caption": "Waited for the red one"
+    },
+    {
+     "src": "/photos/34.webp",
+     "caption": "Rain barrel behind the house"
+    },
+    {
+     "src": "/photos/503.webp",
+     "caption": "Looking straight up"
+    },
+    {
+     "src": "/photos/797.webp",
+     "caption": "Easy to find in a crowd"
+    },
+    {
+     "src": "/photos/146.webp",
+     "caption": "Parked by the step"
+    },
+    {
+     "src": "/photos/429.webp",
+     "caption": "Breakfast"
+    },
+    {
+     "src": "/photos/619.webp",
+     "caption": "Does anyone still call?"
+    },
+    {
+     "src": "/photos/21.webp",
+     "caption": "Worn once"
+    },
+    {
+     "src": "/photos/437.webp",
+     "caption": "The corner with all the umbrellas"
+    },
+    {
+     "src": "/photos/788.webp",
+     "caption": "Ten minutes later it was dark"
+    }
+   ]
+  },
+  {
+   "theme": "A road going somewhere",
+   "shots": [
+    {
+     "src": "/photos/314.webp",
+     "caption": "Nobody for an hour"
+    },
+    {
+     "src": "/photos/191.webp",
+     "caption": "Second gear all the way"
+    },
+    {
+     "src": "/photos/563.webp",
+     "caption": "Straight at the mountains"
+    },
+    {
+     "src": "/photos/964.webp",
+     "caption": "First car after the snow"
+    },
+    {
+     "src": "/photos/17.webp",
+     "caption": "The long way to work"
+    },
+    {
+     "src": "/photos/650.webp",
+     "caption": "Slow down here"
+    },
+    {
+     "src": "/photos/549.webp",
+     "caption": "Good bend"
+    },
+    {
+     "src": "/photos/688.webp",
+     "caption": "It rained, then it didn’t"
+    },
+    {
+     "src": "/photos/379.webp",
+     "caption": "Stopped just for this"
+    },
+    {
+     "src": "/photos/767.webp",
+     "caption": "Trees on both sides"
+    }
+   ]
+  },
+  {
+   "theme": "Something yellow",
+   "shots": [
+    {
+     "src": "/photos/855.webp",
+     "caption": "Biggest yellow I could find"
+    },
+    {
+     "src": "/photos/376.webp",
+     "caption": "Two at once"
+    },
+    {
+     "src": "/photos/419.webp",
+     "caption": "Number 28, full as always"
+    },
+    {
+     "src": "/photos/1072.webp",
+     "caption": "Still runs"
+    },
+    {
+     "src": "/photos/824.webp",
+     "caption": "It does not grow like this"
+    },
+    {
+     "src": "/photos/428.webp",
+     "caption": "My street at four o’clock"
+    },
+    {
+     "src": "/photos/133.webp",
+     "caption": "The doors, not the cars"
+    },
+    {
+     "src": "/photos/389.webp",
+     "caption": "Mind the edge"
+    },
+    {
+     "src": "/photos/167.webp",
+     "caption": "Swept them up, they came back"
+    }
+   ]
+  },
+  {
+   "theme": "Your morning cup",
+   "title": "Before the first word",
+   "story": "One is tea with lemon, one is held in wool gloves, one is shared with a book. Twelve mornings, and every one of them starts with something warm.",
+   "shots": [
+    {
+     "src": "/photos/63.webp",
+     "caption": "Strong, no talking"
+    },
+    {
+     "src": "/photos/30.webp",
+     "caption": "Grandad’s mug"
+    },
+    {
+     "src": "/photos/326.webp",
+     "caption": "Lemon, no sugar"
+    },
+    {
+     "src": "/photos/691.webp",
+     "caption": "Still in bed"
+    },
+    {
+     "src": "/photos/431.webp",
+     "caption": "The one I pay for on Fridays"
+    },
+    {
+     "src": "/photos/755.webp",
+     "caption": "Wool gloves, black coffee"
+    },
+    {
+     "src": "/photos/225.webp",
+     "caption": "Tea first, then flowers"
+    },
+    {
+     "src": "/photos/882.webp",
+     "caption": "On the floor with a book"
+    },
+    {
+     "src": "/photos/42.webp",
+     "caption": "Shared table"
+    },
+    {
+     "src": "/photos/365.webp",
+     "caption": "The good china"
+    },
+    {
+     "src": "/photos/999.webp",
+     "caption": "Three cups, one cake"
+    },
+    {
+     "src": "/photos/1060.webp",
+     "caption": "Worth the wait"
+    }
+   ]
+  },
+  {
+   "theme": "The sky right now",
+   "mine": true,
+   "sample": {
+    "title": "All of it overhead",
+    "story": "Some looked up at noon, one waited for the stars, one only had two minutes before the rain. Twelve people, and the same sky above every caption."
+   },
+   "shots": [
+    {
+     "src": "/photos/1056.webp",
+     "caption": "Nothing to report"
+    },
+    {
+     "src": "/photos/54.webp",
+     "caption": "Proper clouds today"
+    },
+    {
+     "src": "/photos/705.webp",
+     "caption": "Orange, no filter"
+    },
+    {
+     "src": "/photos/741.webp",
+     "caption": "One big one"
+    },
+    {
+     "src": "/photos/888.webp",
+     "caption": "Pink for two minutes"
+    },
+    {
+     "src": "/photos/607.webp",
+     "caption": "Thin and high up"
+    },
+    {
+     "src": "/photos/38.webp",
+     "caption": "Rain in ten minutes"
+    },
+    {
+     "src": "/photos/537.webp",
+     "caption": "Waited for the stars"
+    },
+    {
+     "src": "/photos/1019.webp",
+     "caption": "Something is coming"
+    },
+    {
+     "src": "/photos/583.webp",
+     "caption": "From the window seat"
+    },
+    {
+     "src": "/photos/794.webp",
+     "caption": "Last light"
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "theme": "Something round",
+   "src": "/photos/639.webp"
+  },
+  {
+   "theme": "Something red",
+   "src": "/photos/859.webp"
+  },
+  {
+   "theme": "A door you like",
+   "src": "/photos/946.webp"
+  },
+  {
+   "theme": "Your morning cup",
+   "src": "/photos/691.webp"
+  },
+  {
+   "theme": "Something yellow",
+   "src": "/photos/855.webp"
+  },
+  {
+   "theme": "What’s on your desk",
+   "src": "/photos/534.webp"
+  },
+  {
+   "theme": "A road going somewhere",
+   "src": "/photos/314.webp"
+  },
+  {
+   "theme": "Shoes, seen from above",
+   "src": "/photos/103.webp"
+  },
+  {
+   "theme": "The sky right now",
+   "src": "/photos/1056.webp"
+  },
+  {
+   "theme": "What you’re reading",
+   "src": "/photos/24.webp"
+  },
+  {
+   "theme": "An animal you met",
+   "src": "/photos/837.webp"
+  },
+  {
+   "theme": "Stairs",
+   "src": "/photos/276.webp"
+  }
+ ]
+}
